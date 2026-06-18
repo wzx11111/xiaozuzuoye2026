@@ -1,0 +1,24 @@
+$brand-red: #ec2d36;
+$brand-red-dark: #ce1f29;
+$ink: #17181a;
+$muted: #777b84;
+$line: #ececf0;
+$page-bg: #f7f7f8;
+$card-bg: #ffffff;
+
+.page-shell {
+  min-height: 100vh;
+  background: $page-bg;
+}
+
+.soft-card {
+  background: $card-bg;
+  border-radius: 18rpx;
+  box-shadow: 0 14rpx 34rpx rgba(20, 20, 20, 0.06);
+}
+
+.one-line {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
